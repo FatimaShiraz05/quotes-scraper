@@ -1,8 +1,10 @@
 # Quotes & Authors Scraper
 
+**🔴 Live demo: [fatima-quotes-scraper.streamlit.app](https://fatima-quotes-scraper.streamlit.app)**
+
 A Python scraper that collects every quote from [quotes.toscrape.com](https://quotes.toscrape.com), a site built for scraping practice. It follows pagination, then visits each author's profile page to add their birth date, birthplace and bio. It saves everything as a styled Excel report, CSV and JSON.
 
-**Result:** 100 quotes and 50 author profiles in about 5 seconds, with 0 failed requests.
+**Result:** 100 quotes and 50 author profiles with 0 failed requests. The last run took 13.6 seconds on a normal laptop.
 
 ## What a client gets
 
@@ -46,6 +48,7 @@ python scraper.py                     # everything
 python scraper.py --tag love          # only quotes tagged "love"
 python scraper.py --max-pages 3       # first 3 pages
 python scraper.py --out my_results    # different output folder
+streamlit run app.py                  # dashboard at http://localhost:8501
 ```
 
 ## Adapting it for your site
